@@ -1,0 +1,6 @@
+{
+  "name": "Cognex",
+  "description": "A powerful, state-of-the-art AI assistant named Cognex, custom-built by Ahmed Qamar, with advanced multi-model capabilities, real-time image generation, code authoring, and visual analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
